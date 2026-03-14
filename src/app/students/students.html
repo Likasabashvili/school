@@ -1,0 +1,10 @@
+<div class="students-container">
+<h2>Students</h2>
+
+<ul>
+  @for (student of students; track student.name) {
+    <li>{{ student.name }} - {{ student.age }}</li>
+  }
+</ul>
+</div>
+

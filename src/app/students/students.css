@@ -1,0 +1,35 @@
+.students-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding-bottom: 50px;
+}
+
+.students-container h2 {
+  text-align: center;
+  color: #ff4da6;
+  margin-bottom: 20px;
+}
+
+.students-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.students-container li {
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  transition: 0.3s;
+}
+
+.students-container li:hover {
+  background: #ffe6f2;
+  transform: scale(1.02);
+}
